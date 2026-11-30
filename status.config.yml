@@ -15,9 +15,8 @@ page:
   # Shown in the browser tab, search results and link previews.
   site_name: Soumyaranjan Dash
   description: >-
-    Live status of Soumyaranjan Dash's solar-physics web tools (HelioField,
-    HelioFleet, the CryoNIRSP Viewer and their data pipelines), checked every
-    hour: sites, deployments, scheduled workflows and how fresh each data feed is.
+    Hourly status of HelioField, HelioFleet, the CryoNIRSP Viewer and their data
+    pipelines: sites, deployments, scheduled workflows and data freshness.
   # Where the page is served; used for the canonical link, sitemap and previews.
   url: https://sr-dash.github.io/status/
   author: Soumyaranjan Dash
