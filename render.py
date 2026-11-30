@@ -340,6 +340,12 @@ def render(cfg, status, hist, out: Path) -> None:
     for k, v in repl.items():
         tpl = tpl.replace("%%" + k + "%%", v)
     (out / "index.html").write_text(tpl)
+    # GitHub Pages serves 404.html for any missing address under the page
+    if (WEB / "404.html").exists():
+        nf = (WEB / "404.html").read_text()
+        for k, v in repl.items():
+            nf = nf.replace("%%" + k + "%%", v)
+        (out / "404.html").write_text(nf)
     for f in ("app.js", "style.css", "og.png"):
         if (WEB / f).exists():
             shutil.copy(WEB / f, out / f)

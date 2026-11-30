@@ -1,0 +1,54 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Page not found · %%PAGE_TITLE%%</title>
+<script>
+  // A link pasted with punctuation after it ("…/status/)") reaches this page:
+  // drop the punctuation and go to the address that was meant.
+  (function () {
+    var p = decodeURIComponent(location.pathname), c = p.replace(/[)\]}>'"`.,:;!?\s]+$/, "");
+    if (c && c !== p) {
+      if (!/\/$/.test(c) && !/\.\w+$/.test(c)) c += "/";
+      location.replace(c + location.search + location.hash);
+    }
+  })();
+</script>
+%%ANALYTICS%%
+<meta name="robots" content="noindex, follow">
+%%FAVICON%%
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500;600&family=IBM+Plex+Sans:wght@400;500;600;700&display=swap">
+<link rel="stylesheet" href="%%URL%%style.css">
+<script>try { const t = localStorage.getItem("status.theme"); if (t === "light" || t === "dark") document.documentElement.dataset.theme = t; } catch (e) {}</script>
+<style>
+  .nf { padding: 64px 0 80px; max-width: 640px; }
+  .nf-code { font-family: var(--mono); font-size: 15px; color: var(--muted); margin: 0 0 8px; }
+  .nf h1 { font-size: 30px; line-height: 1.2; margin: 0 0 12px; }
+  .nf p { color: var(--ink-2); margin: 0 0 20px; }
+  .nf ul { padding-left: 1.2em; margin: 0; line-height: 1.9; }
+  .nf a { color: var(--ink); font-weight: 600; }
+</style>
+</head>
+<body>
+<header class="bar">
+  <div class="wrap bar-in">
+    <a class="brand" href="%%HOME%%"><span class="brand-dot" aria-hidden="true"></span>%%SITE_NAME%%</a>
+    <span class="crumb" aria-hidden="true">/</span>
+    <a class="crumb-page" href="%%URL%%">Status</a>
+  </div>
+</header>
+<main class="wrap nf">
+  <p class="nf-code">404</p>
+  <h1>This page doesn&rsquo;t exist</h1>
+  <p>The address you followed has moved, or was never here.</p>
+  <ul>
+    <li><a href="%%URL%%">Status</a>: whether the sites and their pipelines are working now</li>
+    <li><a href="%%URL%%directory/">Status page directory</a>: open-source status pages and live examples</li>
+    <li><a href="%%HOME%%">%%SITE_NAME%%</a></li>
+  </ul>
+</main>
+</body>
+</html>
