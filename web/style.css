@@ -7,7 +7,7 @@
   --bg: #f6f6f3; --rail: #efefeb; --card: #ffffff; --ink: #15171a; --ink-2: #33373d; --muted: #5f656b;
   --rule: #dcdcd7; --rule-soft: #ebebe7; --accent: var(--accent-l, #1f4e87); --accent-wash: #e8edf4;
   --ok: #1f7a4a; --ok-wash: #e2f2e9; --warn: #946200; --warn-wash: #fbf0d6; --fail: #b3261e; --fail-wash: #fbe4e1;
-  --run: #2456a6; --run-wash: #e4ebf7; --idle: #6b7178; --idle-wash: #ececea; --none: #e4e4df;
+  --run: #2456a6; --run-wash: #e4ebf7; --idle: #575d63; --idle-wash: #ececea; --none: #e4e4df;
   --glow-ok: rgba(31, 122, 74, .14); --glow-warn: rgba(148, 98, 0, .16); --glow-fail: rgba(179, 38, 30, .16);
   --shadow: 0 1px 2px rgba(21, 23, 26, .05), 0 10px 30px -18px rgba(21, 23, 26, .25);
   --sans: "IBM Plex Sans", -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
